@@ -1,0 +1,10 @@
+# Findings gitleaks is told to skip, one fingerprint per line. Each entry names a single
+# line in a single commit; nothing here exempts a rule, a path or a pattern.
+#
+# 4b922edf... tests/test_secops.py:220 (github-pat)
+#   The initial commit carried a parametrised fixture for the sensitive-data detector whose
+#   value was the literal prefix `ghp_` followed by the words EXAMPLE NOT A REAL TOKEN and
+#   padding. It was never a credential. The fixture has since been replaced by values
+#   assembled at runtime (tests/synthetic_credentials.py), so the working tree is clean,
+#   but a full-history scan still reaches the original commit and history is not rewritten.
+4b922edf2b901e34a936ee94b5873a7fa016d5ca:tests/test_secops.py:github-pat:220

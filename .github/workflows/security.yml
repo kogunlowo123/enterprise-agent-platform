@@ -134,7 +134,11 @@ jobs:
         with:
           fetch-depth: 0
 
+      # The action defaults to gitleaks 8.24.3, which predates the `[[allowlists]]` table
+      # that .gitleaks.toml is written in and silently ignores it. Pin a release that reads
+      # the configuration this repository actually ships.
       - name: Scan history for committed credentials
         uses: gitleaks/gitleaks-action@v2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_VERSION: "8.30.1"
