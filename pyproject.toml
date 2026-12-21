@@ -9,7 +9,7 @@ description = "Provider-neutral control plane for running LLM agents inside an e
 readme = "README.md"
 requires-python = ">=3.11"
 license = "Apache-2.0"
-authors = [{ name = "Kunle Ogunlowo" }]
+authors = [{ name = "Kehinde (Kenny) Ogunlowo" }]
 keywords = ["agents", "llmops", "rag", "mcp", "ai-platform", "ai-security"]
 classifiers = [
   "Development Status :: 4 - Beta",
